@@ -123,5 +123,30 @@
       "load_avg": 0.06256198347107439,
       "load_max": 0.14
     }
+  },
+  {
+    "ts": "2026-12-08T01:00:37.295102+00:00",
+    "services": {
+      "omok": {
+        "render": {
+          "cpu_peak_m": null
+        }
+      },
+      "2048": {
+        "render": {
+          "cpu_peak_m": null
+        }
+      }
+    },
+    "aiven": {
+      "cpu_pct_avg": 5.390483305434799,
+      "cpu_pct_max": 7.178714859526934,
+      "mem_pct_avg": 69.28322044387082,
+      "mem_pct_max": 70.98151192639382,
+      "disk_pct_avg": 0.1889267023434502,
+      "disk_pct_max": 0.1889267023434502,
+      "load_avg": 0.06,
+      "load_max": 0.14
+    }
   }
 ]
